@@ -19,7 +19,7 @@ Sei fasi, dalla preparazione alla rifinitura. La Fase 1 è in corso, con lo sche
 
 - Repository GitHub, XAMPP (Apache, PHP, MySQL in locale) e struttura delle cartelle (`public`, `api`, `includes`, `assets`, `database`, `docs`).
 - Primo commit con README e schema E/R.
-- Stato: da confermare.
+- Stato: completato.
 
 ### Fase 1: Database
 
