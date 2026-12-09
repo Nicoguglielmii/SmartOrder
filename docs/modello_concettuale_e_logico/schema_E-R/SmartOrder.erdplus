@@ -659,12 +659,12 @@
           "label": "COPRE",
           "sourceEntityDetails": {
             "id": "d537be88-b354-46f8-891e-0688f4274496",
-            "minCardinality": "Mandatory",
+            "minCardinality": "Optional",
             "maxCardinality": "Many"
           },
           "targetEntityDetails": {
             "id": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
-            "minCardinality": "Optional",
+            "minCardinality": "Mandatory",
             "maxCardinality": "One"
           },
           "isSelected": false,
@@ -1058,7 +1058,7 @@
         "target": "d537be88-b354-46f8-891e-0688f4274496",
         "data": {
           "id": "5ae14a8a-e5e7-48b8-b6a7-928e53122fb9->d537be88-b354-46f8-891e-0688f4274496",
-          "minCardinality": "Mandatory",
+          "minCardinality": "Optional",
           "maxCardinality": "Many"
         }
       },
@@ -1069,7 +1069,7 @@
         "target": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
         "data": {
           "id": "5ae14a8a-e5e7-48b8-b6a7-928e53122fb9->2dfd41b9-9460-4336-ad76-76571f8bddcd",
-          "minCardinality": "Optional",
+          "minCardinality": "Mandatory",
           "maxCardinality": "One"
         }
       },
@@ -1139,9 +1139,9 @@
       }
     ],
     "viewport": {
-      "x": 197.97969460093503,
-      "y": 69.59909966438283,
-      "zoom": 0.6845329187202109
+      "x": 159.7601296526351,
+      "y": 102.39468812106679,
+      "zoom": 0.8273106001506338
     }
   },
   "name": "SmartOrder",
@@ -1152,5 +1152,5 @@
     "id": 519553
   },
   "id": 769136,
-  "updatedAtTimestamp": 1796850754
+  "updatedAtTimestamp": 1796850832
 }

@@ -21,8 +21,12 @@ Durante la stesura dello script sono stati definiti i tipi di dato, le chiavi e 
 - organizzata la cartella `docs/` in `modello_concettuale_e_logico/` e `diario/`, con i link relativi corretti;
 - aggiornati README (stato, licenza, struttura, installazione), piano di lavoro, schema logico e regole di lettura.
 
-## Da fare
+## Aggiornamento del diagramma E/R
 
-- Aggiornare `SmartOrder.erdplus` e `schema_ER.svg` (vedi sotto).
-- Scrivere i dati di prova e le query di verifica con `JOIN` per chiudere la Fase 1.
-- Iniziare la Fase 2: connessione PDO e login.
+Il diagramma (`SmartOrder.erdplus` e `schema_ER.svg`) è stato allineato allo script e ai documenti:
+
+- aggiunto l'attributo `attivo` a `UTENTE` e `PRODOTTO`;
+- rinominato `data_ora` in `data_ora_comanda`;
+- `username` reso univoco;
+- corrette le cardinalità minime: nelle associazioni `REGISTRA`, `EFFETTUA`, `RIFERISCE`, `APPARTIENE` e `COPRE` il lato N (rispettivamente `COMANDA`, `COMANDA`, `DETTAGLIO_COMANDA`, `PRODOTTO`, `PAGAMENTO`) è opzionale, mentre il lato "uno" resta obbligatorio; `CONTIENE` resta obbligatoria da entrambi i lati;
+- nella legenda dello SVG è stata aggiunta la notazione "Zero o molti".
