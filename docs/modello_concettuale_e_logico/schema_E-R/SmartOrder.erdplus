@@ -119,13 +119,13 @@
         "parentId": "0b3a6214-4990-48f4-950b-91657420dafb",
         "type": "Attribute",
         "position": {
-          "x": -135.21915754342228,
-          "y": -2.5528333698611334
+          "x": -141.29072750939235,
+          "y": -77.84030094789007
         },
         "data": {
           "label": "username",
           "types": {
-            "Unique": false
+            "Unique": true
           },
           "isSelected": false,
           "isConnectable": false
@@ -142,8 +142,8 @@
         "parentId": "0b3a6214-4990-48f4-950b-91657420dafb",
         "type": "Attribute",
         "position": {
-          "x": 100.21253534871562,
-          "y": -88.83593779853491
+          "x": 134.213327158148,
+          "y": -81.5500538393708
         },
         "data": {
           "label": "nome",
@@ -174,7 +174,7 @@
           },
           "targetEntityDetails": {
             "id": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
-            "minCardinality": "Mandatory",
+            "minCardinality": "Optional",
             "maxCardinality": "Many"
           },
           "isSelected": false,
@@ -196,7 +196,7 @@
           "y": 112.83804788456735
         },
         "data": {
-          "label": "data_ora",
+          "label": "data_ora_comanda",
           "types": [],
           "isSelected": false,
           "isConnectable": false
@@ -265,7 +265,7 @@
           },
           "targetEntityDetails": {
             "id": "44a2b656-ef08-4933-9c17-256b35063663",
-            "minCardinality": "Mandatory",
+            "minCardinality": "Optional",
             "maxCardinality": "Many"
           },
           "isSelected": false,
@@ -283,8 +283,8 @@
         "parentId": "2d66c643-d314-4a7f-916e-4c814a44fa73",
         "type": "Attribute",
         "position": {
-          "x": 2.6053663445866277,
-          "y": -111.37372903709982
+          "x": 63.69634191188925,
+          "y": -123.59496783263609
         },
         "data": {
           "label": "nome_prodotto",
@@ -304,8 +304,8 @@
         "parentId": "2d66c643-d314-4a7f-916e-4c814a44fa73",
         "type": "Attribute",
         "position": {
-          "x": -129.4362226540593,
-          "y": -99.17132763749309
+          "x": -124.82550281326576,
+          "y": -77.11481638071268
         },
         "data": {
           "label": "codice_prodotto",
@@ -444,7 +444,7 @@
           },
           "targetEntityDetails": {
             "id": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
-            "minCardinality": "Mandatory",
+            "minCardinality": "Optional",
             "maxCardinality": "Many"
           },
           "isSelected": false,
@@ -485,8 +485,8 @@
         "parentId": "0b3a6214-4990-48f4-950b-91657420dafb",
         "type": "Attribute",
         "position": {
-          "x": 133.4215214582489,
-          "y": -0.9168232728467558
+          "x": 160.13642930851722,
+          "y": -3.3454512592347783
         },
         "data": {
           "label": "ruolo",
@@ -506,8 +506,8 @@
         "parentId": "0b3a6214-4990-48f4-950b-91657420dafb",
         "type": "Attribute",
         "position": {
-          "x": -97.7064964431977,
-          "y": -88.44157409668716
+          "x": -60.0627626541833,
+          "y": -155.228843722358
         },
         "data": {
           "label": "password_hash",
@@ -527,8 +527,8 @@
         "parentId": "2d66c643-d314-4a7f-916e-4c814a44fa73",
         "type": "Attribute",
         "position": {
-          "x": 135.5652942457914,
-          "y": -106.81441415905978
+          "x": 153.53346801171915,
+          "y": -75.40030019760961
         },
         "data": {
           "label": "prezzo_listino",
@@ -664,7 +664,7 @@
           },
           "targetEntityDetails": {
             "id": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
-            "minCardinality": "Mandatory",
+            "minCardinality": "Optional",
             "maxCardinality": "One"
           },
           "isSelected": false,
@@ -758,7 +758,7 @@
           },
           "targetEntityDetails": {
             "id": "2d66c643-d314-4a7f-916e-4c814a44fa73",
-            "minCardinality": "Mandatory",
+            "minCardinality": "Optional",
             "maxCardinality": "Many"
           },
           "isSelected": false,
@@ -796,14 +796,54 @@
         "parentId": "0b3a6214-4990-48f4-950b-91657420dafb",
         "type": "Attribute",
         "position": {
-          "x": 2.6116517727554083,
-          "y": -160.51793023013835
+          "x": 73.04186337800832,
+          "y": -156.8749882505563
         },
         "data": {
           "label": "codice_utente",
           "types": {
             "Unique": true
           },
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ceab611b-3265-4278-bfb5-4bd38a2bde5e",
+        "parentId": "0b3a6214-4990-48f4-950b-91657420dafb",
+        "type": "Attribute",
+        "position": {
+          "x": -147.10505161622848,
+          "y": 0.17305843975256607
+        },
+        "data": {
+          "label": "attivo",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "9a618e50-0d14-44a4-8ce9-4536b7067403",
+        "parentId": "2d66c643-d314-4a7f-916e-4c814a44fa73",
+        "type": "Attribute",
+        "position": {
+          "x": -45.23126490567165,
+          "y": -122.47265487284298
+        },
+        "data": {
+          "label": "attivo",
+          "types": [],
           "isSelected": false
         },
         "measured": {
@@ -873,7 +913,7 @@
         "target": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
         "data": {
           "id": "1161d3a9-9ffc-40ba-bd9c-9aff0ab0a10b->2dfd41b9-9460-4336-ad76-76571f8bddcd",
-          "minCardinality": "Mandatory",
+          "minCardinality": "Optional",
           "maxCardinality": "Many"
         }
       },
@@ -907,7 +947,7 @@
         "target": "44a2b656-ef08-4933-9c17-256b35063663",
         "data": {
           "id": "9a59c77c-64a2-407e-a4ca-bf973a123bf3->44a2b656-ef08-4933-9c17-256b35063663",
-          "minCardinality": "Mandatory",
+          "minCardinality": "Optional",
           "maxCardinality": "Many"
         }
       },
@@ -965,7 +1005,7 @@
         "target": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
         "data": {
           "id": "7ede55ad-68ef-41fc-a2dd-f53d4413c3f7->2dfd41b9-9460-4336-ad76-76571f8bddcd",
-          "minCardinality": "Mandatory",
+          "minCardinality": "Optional",
           "maxCardinality": "Many"
         }
       },
@@ -1029,7 +1069,7 @@
         "target": "2dfd41b9-9460-4336-ad76-76571f8bddcd",
         "data": {
           "id": "5ae14a8a-e5e7-48b8-b6a7-928e53122fb9->2dfd41b9-9460-4336-ad76-76571f8bddcd",
-          "minCardinality": "Mandatory",
+          "minCardinality": "Optional",
           "maxCardinality": "One"
         }
       },
@@ -1069,7 +1109,7 @@
         "target": "2d66c643-d314-4a7f-916e-4c814a44fa73",
         "data": {
           "id": "dd660f4f-8e3e-4ef8-9f45-4e01c4fcee49->2d66c643-d314-4a7f-916e-4c814a44fa73",
-          "minCardinality": "Mandatory",
+          "minCardinality": "Optional",
           "maxCardinality": "Many"
         }
       },
@@ -1084,12 +1124,24 @@
         "type": "Attribute",
         "source": "0b3a6214-4990-48f4-950b-91657420dafb",
         "target": "a8adc63d-e008-47e0-9dff-dbf69edb7d4f"
+      },
+      {
+        "id": "9977e6d9-7ff5-4661-9c1d-57882c5727ce",
+        "type": "Attribute",
+        "source": "0b3a6214-4990-48f4-950b-91657420dafb",
+        "target": "ceab611b-3265-4278-bfb5-4bd38a2bde5e"
+      },
+      {
+        "id": "aaa3cda0-1af3-422a-b242-22cb3839ad11",
+        "type": "Attribute",
+        "source": "2d66c643-d314-4a7f-916e-4c814a44fa73",
+        "target": "9a618e50-0d14-44a4-8ce9-4536b7067403"
       }
     ],
     "viewport": {
-      "x": -13.277459391240654,
-      "y": 35.03185414846655,
-      "zoom": 0.7937005119930289
+      "x": 197.97969460093503,
+      "y": 69.59909966438283,
+      "zoom": 0.6845329187202109
     }
   },
   "name": "SmartOrder",
@@ -1100,5 +1152,5 @@
     "id": 519553
   },
   "id": 769136,
-  "updatedAtTimestamp": 1796762861
+  "updatedAtTimestamp": 1796850754
 }

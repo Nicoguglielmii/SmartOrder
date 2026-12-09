@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="930" viewBox="0 0 1700 930" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1700" height="930" fill="#ffffff"/>
+<text x="40" y="48" font-size="24" font-weight="700" fill="#1a1a2e">SmartOrder</text>
+<text x="40" y="72" font-size="14" fill="#5a6070">Schema E/R della versione 1</text>
+<line x1="600.0" y1="225.0" x2="600.0" y2="117.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="558.7" y1="225.0" x2="442.3" y2="154.6" stroke="#555b66" stroke-width="1.3"/>
+<line x1="642.4" y1="225.0" x2="766.0" y2="152.1" stroke="#555b66" stroke-width="1.3"/>
+<line x1="535.0" y1="250.0" x2="441.2" y2="250.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="665.0" y1="250.0" x2="764.0" y2="250.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="197.9" y1="425.0" x2="191.8" y2="352.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="198.0" y1="475.0" x2="191.8" y2="553.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="557.9" y1="475.0" x2="468.2" y2="528.3" stroke="#555b66" stroke-width="1.3"/>
+<line x1="644.6" y1="475.0" x2="740.7" y2="528.8" stroke="#555b66" stroke-width="1.3"/>
+<line x1="655.9" y1="425.0" x2="754.5" y2="380.9" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1164.0" y1="423.0" x2="1266.6" y2="371.7" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1210.0" y1="450.0" x2="1282.1" y2="450.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1167.9" y1="477.0" x2="1279.1" y2="528.9" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1110.0" y1="477.0" x2="1110.0" y2="538.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1074.8" y1="225.0" x2="983.8" y2="160.5" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1110.0" y1="225.0" x2="1110.0" y2="112.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1145.2" y1="225.0" x2="1236.4" y2="160.3" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1474.2" y1="225.0" x2="1486.3" y2="152.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="1474.2" y1="275.0" x2="1486.3" y2="348.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="535.0" y1="690.0" x2="462.4" y2="690.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="665.0" y1="690.0" x2="737.6" y2="690.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="570.0" y1="715.0" x2="475.3" y2="793.9" stroke="#555b66" stroke-width="1.3"/>
+<line x1="631.0" y1="715.0" x2="729.0" y2="794.0" stroke="#555b66" stroke-width="1.3"/>
+<line x1="600.0" y1="275.0" x2="600" y2="328" stroke="#555b66" stroke-width="1.6"/>
+<line x1="600.0" y1="425.0" x2="600" y2="372" stroke="#555b66" stroke-width="1.6"/>
+<line x1="265.0" y1="450.0" x2="340" y2="450" stroke="#555b66" stroke-width="1.6"/>
+<line x1="535.0" y1="450.0" x2="460" y2="450" stroke="#555b66" stroke-width="1.6"/>
+<line x1="665.0" y1="450.0" x2="780" y2="450" stroke="#555b66" stroke-width="1.6"/>
+<line x1="1010.0" y1="450.0" x2="900" y2="450" stroke="#555b66" stroke-width="1.6"/>
+<line x1="1110.0" y1="275.0" x2="1110" y2="328" stroke="#555b66" stroke-width="1.6"/>
+<line x1="1110.0" y1="423.0" x2="1110" y2="372" stroke="#555b66" stroke-width="1.6"/>
+<line x1="1405.0" y1="250.0" x2="1350" y2="250" stroke="#555b66" stroke-width="1.6"/>
+<line x1="1175.0" y1="250.0" x2="1230" y2="250" stroke="#555b66" stroke-width="1.6"/>
+<line x1="600.0" y1="475.0" x2="600" y2="548" stroke="#555b66" stroke-width="1.6"/>
+<line x1="600.0" y1="665.0" x2="600" y2="592" stroke="#555b66" stroke-width="1.6"/>
+<ellipse cx="600" cy="95" rx="70.7" ry="22" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="600" y="99.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e" text-decoration="underline">codice_utente</text>
+<ellipse cx="410" cy="135" rx="70.7" ry="22" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="410" y="139.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">password_hash</text>
+<ellipse cx="795" cy="135" rx="46.0" ry="22" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="795" y="139.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">nome</text>
+<ellipse cx="390" cy="250" rx="51.2" ry="22" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="390" y="254.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">username</text>
+<ellipse cx="810" cy="250" rx="46.0" ry="22" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="810" y="254.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">ruolo</text>
+<ellipse cx="190" cy="330" rx="70.7" ry="22" fill="#E3F6EC" stroke="#2E8B5E" stroke-width="1.5"/>
+<text x="190" y="334.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e" text-decoration="underline">numero_tavolo</text>
+<ellipse cx="190" cy="575" rx="66.8" ry="22" fill="#E3F6EC" stroke="#2E8B5E" stroke-width="1.5"/>
+<text x="190" y="579.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">stato_tavolo</text>
+<ellipse cx="435" cy="548" rx="74.6" ry="22" fill="#EFE9FB" stroke="#6246B5" stroke-width="1.5"/>
+<text x="435" y="552.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e" text-decoration="underline">codice_comanda</text>
+<ellipse cx="775" cy="548" rx="70.7" ry="22" fill="#EFE9FB" stroke="#6246B5" stroke-width="1.5"/>
+<text x="775" y="552.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">stato_comanda</text>
+<ellipse cx="790" cy="365" rx="51.2" ry="22" fill="#EFE9FB" stroke="#6246B5" stroke-width="1.5"/>
+<text x="790" y="369.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">data_ora</text>
+<ellipse cx="1300" cy="355" rx="51.2" ry="22" fill="#FDEFDC" stroke="#C27413" stroke-width="1.5"/>
+<text x="1300" y="359.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">quantita</text>
+<ellipse cx="1345" cy="450" rx="62.9" ry="22" fill="#FDEFDC" stroke="#C27413" stroke-width="1.5"/>
+<text x="1345" y="454.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">numero_riga</text>
+<line x1="1305.4" y1="458" x2="1384.6" y2="458" stroke="#1a1a2e" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="1320" cy="548" rx="82.4" ry="22" fill="#FDEFDC" stroke="#C27413" stroke-width="1.5"/>
+<text x="1320" y="552.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">prezzo_applicato</text>
+<ellipse cx="1110" cy="560" rx="46.0" ry="22" fill="#FDEFDC" stroke="#C27413" stroke-width="1.5"/>
+<text x="1110" y="564.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">note</text>
+<ellipse cx="955" cy="140" rx="78.5" ry="22" fill="#E0F4F7" stroke="#1E8794" stroke-width="1.5"/>
+<text x="955" y="144.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e" text-decoration="underline">codice_prodotto</text>
+<ellipse cx="1110" cy="90" rx="70.7" ry="22" fill="#E0F4F7" stroke="#1E8794" stroke-width="1.5"/>
+<text x="1110" y="94.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">nome_prodotto</text>
+<ellipse cx="1265" cy="140" rx="74.6" ry="22" fill="#E0F4F7" stroke="#1E8794" stroke-width="1.5"/>
+<text x="1265" y="144.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">prezzo_listino</text>
+<ellipse cx="1490" cy="130" rx="82.4" ry="22" fill="#E0F4F7" stroke="#1E8794" stroke-width="1.5"/>
+<text x="1490" y="134.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e" text-decoration="underline">codice_categoria</text>
+<ellipse cx="1490" cy="370" rx="74.6" ry="22" fill="#E0F4F7" stroke="#1E8794" stroke-width="1.5"/>
+<text x="1490" y="374.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">nome_categoria</text>
+<ellipse cx="380" cy="690" rx="82.4" ry="22" fill="#FCE6EC" stroke="#B93A5C" stroke-width="1.5"/>
+<text x="380" y="694.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">metodo_pagamento</text>
+<ellipse cx="820" cy="690" rx="82.4" ry="22" fill="#FCE6EC" stroke="#B93A5C" stroke-width="1.5"/>
+<text x="820" y="694.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e" text-decoration="underline">codice_pagamento</text>
+<ellipse cx="450" cy="815" rx="90.2" ry="22" fill="#FCE6EC" stroke="#B93A5C" stroke-width="1.5"/>
+<text x="450" y="819.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">data_ora_pagamento</text>
+<ellipse cx="755" cy="815" rx="86.3" ry="22" fill="#FCE6EC" stroke="#B93A5C" stroke-width="1.5"/>
+<text x="755" y="819.5" font-size="12.5" text-anchor="middle" fill="#1a1a2e">importo_pagamento</text>
+<polygon points="600,328 660,350 600,372 540,350" fill="#F4F5F8" stroke="#6b7280" stroke-width="1.6"/>
+<text x="600" y="354" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1a1a2e">REGISTRA</text>
+<polygon points="400,428 460,450 400,472 340,450" fill="#F4F5F8" stroke="#6b7280" stroke-width="1.6"/>
+<text x="400" y="454" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1a1a2e">EFFETTUA</text>
+<polygon points="840,428 900,450 840,472 780,450" fill="#F4F5F8" stroke="#6b7280" stroke-width="1.6"/>
+<text x="840" y="454" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1a1a2e">CONTIENE</text>
+<polygon points="1110,328 1170,350 1110,372 1050,350" fill="#F4F5F8" stroke="#6b7280" stroke-width="1.6"/>
+<text x="1110" y="354" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1a1a2e">RIFERISCE</text>
+<polygon points="1290,228 1350,250 1290,272 1230,250" fill="#F4F5F8" stroke="#6b7280" stroke-width="1.6"/>
+<text x="1290" y="254" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1a1a2e">APPARTIENE</text>
+<polygon points="600,548 660,570 600,592 540,570" fill="#F4F5F8" stroke="#6b7280" stroke-width="1.6"/>
+<text x="600" y="574" font-size="11.5" font-weight="600" text-anchor="middle" fill="#1a1a2e">COPRE</text>
+<rect x="535.0" y="225.0" width="130" height="50" rx="4" fill="#9CC3FA" stroke="#2F63B5" stroke-width="2.2"/>
+<text x="600" y="255" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a2e">UTENTE</text>
+<rect x="135.0" y="425.0" width="130" height="50" rx="4" fill="#9ADDB8" stroke="#2E8B5E" stroke-width="2.2"/>
+<text x="200" y="455" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a2e">TAVOLO</text>
+<rect x="535.0" y="425.0" width="130" height="50" rx="4" fill="#C3B2F0" stroke="#6246B5" stroke-width="2.2"/>
+<text x="600" y="455" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a2e">COMANDA</text>
+<rect x="1010.0" y="423.0" width="200" height="54" rx="4" fill="#F8C58A" stroke="#C27413" stroke-width="2.2"/>
+<rect x="1015.0" y="428.0" width="190" height="44" rx="2" fill="none" stroke="#C27413" stroke-width="1.6"/>
+<text x="1110" y="455" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1a1a2e">DETTAGLIO_COMANDA</text>
+<rect x="1045.0" y="225.0" width="130" height="50" rx="4" fill="#8ED6E0" stroke="#1E8794" stroke-width="2.2"/>
+<text x="1110" y="255" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a2e">PRODOTTO</text>
+<rect x="1405.0" y="225.0" width="130" height="50" rx="4" fill="#8ED6E0" stroke="#1E8794" stroke-width="2.2"/>
+<text x="1470" y="255" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a2e">CATEGORIA</text>
+<rect x="535.0" y="665.0" width="130" height="50" rx="4" fill="#F4A9BC" stroke="#B93A5C" stroke-width="2.2"/>
+<text x="600" y="695" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a2e">PAGAMENTO</text>
+<line x1="608.0" y1="286.0" x2="592.0" y2="286.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="608.0" y1="292.0" x2="592.0" y2="292.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="600.0" y1="408.0" x2="591.0" y2="425.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="600.0" y1="408.0" x2="600.0" y2="425.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="600.0" y1="408.0" x2="609.0" y2="425.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="592.0" y1="402.0" x2="608.0" y2="402.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="276.0" y1="442.0" x2="276.0" y2="458.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="282.0" y1="442.0" x2="282.0" y2="458.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="518.0" y1="450.0" x2="535.0" y2="459.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="518.0" y1="450.0" x2="535.0" y2="450.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="518.0" y1="450.0" x2="535.0" y2="441.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="512.0" y1="458.0" x2="512.0" y2="442.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="676.0" y1="442.0" x2="676.0" y2="458.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="682.0" y1="442.0" x2="682.0" y2="458.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="993.0" y1="450.0" x2="1010.0" y2="459.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="993.0" y1="450.0" x2="1010.0" y2="450.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="993.0" y1="450.0" x2="1010.0" y2="441.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="987.0" y1="458.0" x2="987.0" y2="442.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1118.0" y1="286.0" x2="1102.0" y2="286.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1118.0" y1="292.0" x2="1102.0" y2="292.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1110.0" y1="406.0" x2="1101.0" y2="423.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1110.0" y1="406.0" x2="1110.0" y2="423.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1110.0" y1="406.0" x2="1119.0" y2="423.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1102.0" y1="400.0" x2="1118.0" y2="400.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1394.0" y1="258.0" x2="1394.0" y2="242.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1388.0" y1="258.0" x2="1388.0" y2="242.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1192.0" y1="250.0" x2="1175.0" y2="241.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1192.0" y1="250.0" x2="1175.0" y2="250.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1192.0" y1="250.0" x2="1175.0" y2="259.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1198.0" y1="242.0" x2="1198.0" y2="258.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="608.0" y1="486.0" x2="592.0" y2="486.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="608.0" y1="492.0" x2="592.0" y2="492.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="600.0" y1="648.0" x2="591.0" y2="665.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="600.0" y1="648.0" x2="600.0" y2="665.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="600.0" y1="648.0" x2="609.0" y2="665.0" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="592.0" y1="642.0" x2="608.0" y2="642.0" stroke="#1a1a2e" stroke-width="2"/>
+<rect x="1130" y="630" width="500" height="285" rx="10" fill="#FAFAFC" stroke="#D5D8E0" stroke-width="1.2"/>
+<text x="1150" y="658" font-size="14" font-weight="700" fill="#1a1a2e">Legenda</text>
+<rect x="1150" y="674" width="56" height="26" rx="3" fill="#9CC3FA" stroke="#2F63B5" stroke-width="2"/>
+<text x="1222" y="692" font-size="12.5" fill="#1a1a2e">Entità</text>
+<rect x="1150" y="712" width="56" height="26" rx="3" fill="#F8C58A" stroke="#C27413" stroke-width="2"/>
+<rect x="1154" y="716" width="48" height="18" rx="2" fill="none" stroke="#C27413" stroke-width="1.5"/>
+<text x="1222" y="730" font-size="12.5" fill="#1a1a2e">Entità debole</text>
+<polygon points="1178,750 1208,764 1178,778 1148,764" fill="#F4F5F8" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1222" y="768" font-size="12.5" fill="#1a1a2e">Associazione</text>
+<ellipse cx="1178" cy="802" rx="30" ry="13" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="1222" y="806" font-size="12.5" fill="#1a1a2e">Attributo</text>
+<ellipse cx="1178" cy="836" rx="30" ry="13" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="1178" y="840" font-size="10.5" text-anchor="middle" fill="#1a1a2e" text-decoration="underline">chiave</text>
+<text x="1222" y="840" font-size="12.5" fill="#1a1a2e">Chiave primaria</text>
+<ellipse cx="1178" cy="872" rx="30" ry="13" fill="#E6F0FF" stroke="#2F63B5" stroke-width="1.5"/>
+<text x="1178" y="876" font-size="10.5" text-anchor="middle" fill="#1a1a2e">parziale</text>
+<line x1="1158" y1="880" x2="1198" y2="880" stroke="#1a1a2e" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="1222" y="876" font-size="12.5" fill="#1a1a2e">Chiave parziale</text>
+<line x1="1420" y1="688" x2="1480" y2="688" stroke="#555b66" stroke-width="1.6"/>
+<line x1="1431" y1="680" x2="1431" y2="696" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1437" y1="680" x2="1437" y2="696" stroke="#1a1a2e" stroke-width="2"/>
+<text x="1492" y="692" font-size="12.5" fill="#1a1a2e">Uno</text>
+<line x1="1420" y1="730" x2="1480" y2="730" stroke="#555b66" stroke-width="1.6"/>
+<line x1="1437" y1="730" x2="1420" y2="721" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1437" y1="730" x2="1420" y2="730" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1437" y1="730" x2="1420" y2="739" stroke="#1a1a2e" stroke-width="2"/>
+<line x1="1443" y1="722" x2="1443" y2="738" stroke="#1a1a2e" stroke-width="2"/>
+<text x="1492" y="734" font-size="12.5" fill="#1a1a2e">Uno o molti</text>
+<text x="1420" y="780" font-size="11.5" fill="#5a6070">I colori distinguono i gruppi:</text>
+<rect x="1420" y="794" width="14" height="14" rx="3" fill="#9CC3FA" stroke="#2F63B5" stroke-width="1.4"/>
+<text x="1440" y="805.5" font-size="11.5" fill="#1a1a2e">Utenti</text>
+<rect x="1508" y="794" width="14" height="14" rx="3" fill="#9ADDB8" stroke="#2E8B5E" stroke-width="1.4"/>
+<text x="1528" y="805.5" font-size="11.5" fill="#1a1a2e">Tavoli</text>
+<rect x="1420" y="818" width="14" height="14" rx="3" fill="#C3B2F0" stroke="#6246B5" stroke-width="1.4"/>
+<text x="1440" y="829.5" font-size="11.5" fill="#1a1a2e">Comande</text>
+<rect x="1508" y="818" width="14" height="14" rx="3" fill="#F8C58A" stroke="#C27413" stroke-width="1.4"/>
+<text x="1528" y="829.5" font-size="11.5" fill="#1a1a2e">Dettaglio</text>
+<rect x="1420" y="842" width="14" height="14" rx="3" fill="#8ED6E0" stroke="#1E8794" stroke-width="1.4"/>
+<text x="1440" y="853.5" font-size="11.5" fill="#1a1a2e">Menu</text>
+<rect x="1508" y="842" width="14" height="14" rx="3" fill="#F4A9BC" stroke="#B93A5C" stroke-width="1.4"/>
+<text x="1528" y="853.5" font-size="11.5" fill="#1a1a2e">Pagamenti</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0MjY4YzcwZS1lMzBlLTRjYTEtOGFiMy01ZTJjMWNhOTc3N2IAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDuYQuA0F2BCv59XD6aGJ6sAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNGMzMWYyNi0zNTlkLTRiMjYtOGYxMS0xYjQwZTNhNzQ2YzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNopMiB2gZYHayWFLCe/m1zeAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVcxmcEAwF/1pDwdE3IQGN25uIZAbXMPixSTnwu7p/VOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaI1WNIBPGftMloYHkjqlGW4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOWHXgB0ZjH2Gz+wSzJeyh1Q+6hWHUlObfNK3bNaehOSZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUYXZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQyNjhjNzBlLWUzMGUtNGNhMS04YWIzLTVlMmMxY2E5Nzc3Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdmZTcyZTliLTA0M2ItNGYyYi1iZTQwLTI0YmQ2ZDA5NWI2NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBVzGZwQDAX/WkPB0TchAY3bm4hkBtcw+LFJOfC7un9U6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbmHX2TfQo71zQtfkb0M64sIX72Nl6kpQvp/7e6oWV7OiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggxn3ltkHT92Qx9tleOa3zXMw1TAMdg37XA7BtJXZ29Uh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIwpW8VcWCbDPvrFGEyVxRLVNW45t0hZdQQHh5yl8DLgDmIQvUFzD4Me8pgDmgqka++UTC2dLrIShClCak8kpfU=</c2pa:manifest></metadata></svg>
