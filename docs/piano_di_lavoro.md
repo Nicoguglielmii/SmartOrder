@@ -1,6 +1,6 @@
 # Piano di lavoro SmartOrder
 
-Ultimo aggiornamento: 9 dicembre 2026
+Ultimo aggiornamento: 10 dicembre 2026
 
 ## Panoramica
 
@@ -29,8 +29,8 @@ La versione 1 di SmartOrder copre l'intero percorso dell'ordine, dal tavolo al p
 ### Fase 1: Database
 
 - Fatto: schema E/R con 7 entità, schema logico relazionale, diagramma E/R aggiornato (`SmartOrder.erdplus`, `schema_ER.svg`), script `schema.sql` con tipi di dato, chiavi e vincoli, revisione dello schema (ruoli, stati della comanda, categorie, chiave di `Dettaglio_Comanda`, campo `attivo`).
-- Da fare: scrivere i dati di prova e le query di verifica con `JOIN` (totale di una comanda, comande per tavolo, incasso per metodo di pagamento).
-- Stato: in corso.
+- Fatto anche: dati di prova (`database/test/dati_di_prova.sql`), tre query di verifica con `JOIN`, `SUM` e `GROUP BY` (totale per comanda, quantità e totale per prodotto, totale pagato per comanda), script `genera_hash.php` per gli hash delle password, appunti su SQL e hash in `docs/appunti/`.
+- Stato: completato.
 
 ### Fase 2: Connessione e login
 

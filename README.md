@@ -44,10 +44,13 @@ smartorder/
 ├── api/         script PHP chiamati con fetch
 ├── includes/    connessione al database e funzioni comuni
 ├── assets/      CSS, JavaScript, immagini
-├── database/    script SQL (schema.sql)
+├── database/    script SQL
+│   ├── schema.sql
+│   └── test/    dati di prova, query di verifica, genera_hash.php
 └── docs/        documentazione
     ├── piano_di_lavoro.md
     ├── modello_concettuale_e_logico/   schema E/R, schema logico, regole di lettura
+    ├── appunti/                        appunti su SQL e sull'hash delle password
     └── diario/                         recap giornalieri
 ```
 
@@ -65,6 +68,8 @@ Scelte principali:
 - ogni pagamento si riferisce a una comanda; la struttura è già pronta per i pagamenti divisi;
 - non si registrano dati di carte, solo il metodo di pagamento.
 
+Per provare lo schema, in [`database/test/`](database/test/) ci sono i dati di prova (`dati_di_prova.sql`), tre query di verifica (`1.sql`, `2.sql`, `3.sql`) e lo script `genera_hash.php` per creare gli hash delle password.
+
 Tabelle previste per la versione 2: `INGREDIENTI`, `RICETTE`, `MOVIMENTI_MAGAZZINO`, `FORNITORI`, `COSTI_FISSI`, `LOG_ATTIVITA`.
 
 ## Documentazione
@@ -72,6 +77,7 @@ Tabelle previste per la versione 2: `INGREDIENTI`, `RICETTE`, `MOVIMENTI_MAGAZZI
 Nella cartella [`docs/`](docs/) sono raccolti tutti i materiali di analisi, progettazione e avanzamento del progetto:
 
 - **Progettazione del database** ([`docs/modello_concettuale_e_logico/`](docs/modello_concettuale_e_logico/)): schema E/R (`SmartOrder.erdplus`, `schema_ER.svg`), [schema logico relazionale](docs/modello_concettuale_e_logico/relazioni_derivate_dallo_schema_E-R.md) e [regole di lettura](docs/modello_concettuale_e_logico/regole_di_lettura.md).
+- **Appunti** ([`docs/appunti/`](docs/appunti/)): [comandi e concetti SQL](docs/appunti/comandi_sql.md) e [generazione dell'hash delle password](docs/appunti/hash_password_php.md).
 - **Pianificazione:** [piano di lavoro](docs/piano_di_lavoro.md).
 - **Avanzamento** ([`docs/diario/`](docs/diario/)): recap giornalieri delle attività svolte.
 
@@ -92,18 +98,19 @@ Nella cartella [`docs/`](docs/) sono raccolti tutti i materiali di analisi, prog
    ```
 3. Avvia Apache e MySQL dal pannello di XAMPP.
 4. Importa `database/schema.sql` da phpMyAdmin: lo script crea il database `smartorder` e le sue tabelle (attenzione: rilanciandolo le tabelle vengono ricreate e i dati cancellati).
-5. Copia il file di configurazione di esempio e inserisci le tue credenziali:
+5. (Facoltativo) Importa `database/test/dati_di_prova.sql` per avere dati di esempio. Gli utenti di prova sono `admin`, `cameriere1` e `bar1`; le password sono quelle con cui sono stati generati gli hash (per crearne di nuovi: `php database/test/genera_hash.php <password>`).
+6. Copia il file di configurazione di esempio e inserisci le tue credenziali:
    ```
    includes/config.example.php  ->  includes/config.php
    ```
-6. Apri `http://localhost/smartorder/public/` nel browser.
+7. Apri `http://localhost/smartorder/public/` nel browser.
 
 ## Stato del progetto
 
 | Fase | Attività | Stato |
 | :--- | :--- | :---: |
 | Fase 0 | Preparazione repository e struttura cartelle | ✅ Completata |
-| Fase 1 | Schema ER e database (`schema.sql`) | 🔄 In corso (schema.sql pronto; mancano dati di prova e query di verifica) |
+| Fase 1 | Schema ER e database (`schema.sql`, dati di prova, query di verifica) | ✅ Completata |
 | Fase 2 | Connessione PDO, login e ruoli | ⏳ Da iniziare |
 | Fase 3 | Gestione admin (prodotti, tavoli, categorie, utenti) | ⏳ Da iniziare |
 | Fase 4 | Comande del cameriere e schermata bar | ⏳ Da iniziare |
